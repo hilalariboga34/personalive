@@ -92,8 +92,8 @@ ICT-COMPETITION-2027/
 
 The latest backend and frontend integration work is maintained in the following development branches until final consolidation into `main`:
 
-- [`backend-gelistirme`](https://github.com/hilalariboga34/ICT-COMPETITION-2027/tree/backend-gelistirme)
-- [`frontend-gelistirme`](https://github.com/hilalariboga34/ICT-COMPETITION-2027/tree/frontend-gelistirme)
+- [`backend-gelistirme`](https://github.com/hilalariboga34/personalive/tree/backend-gelistirme)
+- [`frontend-gelistirme`](https://github.com/hilalariboga34/personalive/tree/frontend-gelistirme)
 
 ## Analysis API Contract
 
@@ -134,8 +134,8 @@ The validated result is committed to PostgreSQL before being broadcast to client
 ### 1. Clone the repository and download model assets
 
 ```bash
-git clone https://github.com/hilalariboga34/ICT-COMPETITION-2027.git
-cd ICT-COMPETITION-2027
+git clone https://github.com/hilalariboga34/personalive.git
+cd personalive
 git lfs pull
 ```
 
@@ -143,9 +143,9 @@ git lfs pull
 
 Use the backend documentation for environment configuration, migrations, API startup, and tests:
 
-- [`personalive-backend/README.md`](https://github.com/hilalariboga34/ICT-COMPETITION-2027/blob/backend-gelistirme/personalive-backend/README.md)
-- [`personalive-backend/DATABASE.md`](https://github.com/hilalariboga34/ICT-COMPETITION-2027/blob/backend-gelistirme/personalive-backend/DATABASE.md)
-- [`personalive-backend/AI_INTEGRATION.md`](https://github.com/hilalariboga34/ICT-COMPETITION-2027/blob/backend-gelistirme/personalive-backend/AI_INTEGRATION.md)
+- [`personalive-backend/README.md`](https://github.com/hilalariboga34/personalive/blob/backend-gelistirme/personalive-backend/README.md)
+- [`personalive-backend/DATABASE.md`](https://github.com/hilalariboga34/personalive/blob/backend-gelistirme/personalive-backend/DATABASE.md)
+- [`personalive-backend/AI_INTEGRATION.md`](https://github.com/hilalariboga34/personalive/blob/backend-gelistirme/personalive-backend/AI_INTEGRATION.md)
 
 ### 3. Frontend
 
